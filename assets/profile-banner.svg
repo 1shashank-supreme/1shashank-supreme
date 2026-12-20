@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Shashank Puppala — AI/ML Engineer</title>
+  <desc id="desc">A dark navy and violet gradient banner with abstract AI network lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#18264a"/>
+      <stop offset="1" stop-color="#3b1f67"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="26" fill="url(#grid)"/>
+  <circle cx="1030" cy="66" r="190" fill="#8b5cf6" opacity=".12"/>
+  <circle cx="1090" cy="300" r="150" fill="#22d3ee" opacity=".09"/>
+  <g fill="none" stroke="url(#accent)" stroke-opacity=".55" stroke-width="2">
+    <path d="M800 87 910 145 1040 95 1130 165 1010 235 880 220 800 87M910 145l100 90M1040 95l-30 140M880 220l30-75 220 20"/>
+  </g>
+  <g fill="#a5f3fc">
+    <circle cx="800" cy="87" r="6"/><circle cx="910" cy="145" r="7"/><circle cx="1040" cy="95" r="5"/><circle cx="1130" cy="165" r="6"/><circle cx="1010" cy="235" r="7"/><circle cx="880" cy="220" r="5"/>
+  </g>
+  <rect x="76" y="72" width="48" height="4" rx="2" fill="url(#accent)"/>
+  <text x="76" y="145" fill="#fff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="52" font-weight="700">Shashank Puppala</text>
+  <text x="79" y="190" fill="#c4b5fd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="600" letter-spacing="3">AI / ML ENGINEER</text>
+  <text x="79" y="238" fill="#dbeafe" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Building reliable AI—from predictive models to agentic systems.</text>
+</svg>
